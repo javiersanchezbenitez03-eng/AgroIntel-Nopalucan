@@ -1,0 +1,88 @@
+# ==================================================
+# ENTORNOS VIRTUALES
+# ==================================================
+.venv/
+venv/
+env/
+
+# ==================================================
+# ARCHIVOS DE PYTHON
+# ==================================================
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# ==================================================
+# CREDENCIALES Y SEGURIDAD
+# ==================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+service-account.json
+.aws/
+.streamlit/secrets.toml
+
+# ==================================================
+# DATOS SATELITALES
+# ==================================================
+datos/raw/*
+datos/processed/*
+*.tif
+*.tiff
+
+# ==================================================
+# MODELOS ENTRENADOS
+# ==================================================
+*.pkl
+*.joblib
+
+# ==================================================
+# RESPALDOS DE BASE DE DATOS
+# ==================================================
+*.backup
+*.dump
+
+# ==================================================
+# ARCHIVOS TEMPORALES
+# ==================================================
+*.log
+*.tmp
+*.bak
+
+# ==================================================
+# EDITORES DE CODIGO
+# ==================================================
+.vscode/
+.idea/
+
+# ==================================================
+# SISTEMA OPERATIVO
+# ==================================================
+.DS_Store
+Thumbs.db
+
+# Permitir publicar unicamente el modelo principal V1
+!modelos/random_forest_agrointel.pkl
+
+# Excluir diagnosticos internos
+diagnostico_agrointel.txt
+
+# ==========================================
+# ARCHIVOS DE RESPALDO
+# ==========================================
+api/main_respaldo.py
+frontend/app_original.py
+
+# Archivos temporales de pruebas
+resultados/prueba_descarga.txt
+resultados/prueba_s3.txt
+
+# Permitir publicar mapas de clasificacion
+!resultados/mapas/clasificacion_2024.tif
+!resultados/mapas/clasificacion_2025.tif
+!resultados/mapas/clasificacion_2026.tif
